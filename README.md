@@ -1,7 +1,6 @@
-# LangChain Crash Course (Hands-on)
+# LangChain Hands-on Project
 
-Practical version of the "LangChain Full Crash Course - AI Agents in Python" topics (NeuralNine).
-Built with the LangChain v1 API and Groq (RAG uses local embeddings). Each file is small and self-contained.
+Practical examples of the main LangChain topics, built with the LangChain v1 API and Groq (RAG uses local embeddings). Each file is small and self-contained.
 
 ## Setup
 ```bash
