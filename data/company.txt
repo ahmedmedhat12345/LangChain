@@ -1,0 +1,5 @@
+Acme Robotics was founded in 2019 in Cairo. The company builds warehouse robots.
+The CEO is Sara Nabil. The main product is the Acme Picker, a robot that picks boxes.
+Acme Picker costs 12,000 USD and has a 2 year warranty.
+Support is available Sunday to Thursday, from 9 AM to 5 PM Cairo time.
+The company has 85 employees and offices in Cairo and Dubai.
